@@ -1,0 +1,86 @@
+ <!-- Footer -->
+    <footer class="bg-gradient-to-r from-purple-900 to-purple-700 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">Purple Haze Experience</h3>
+                    <p class="text-purple-200">Celebrating the music that changed the world</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-purple-200 hover:text-white transition duration-300">
+                        <i data-feather="facebook"></i>
+                    </a>
+                    <a href="#" class="text-purple-200 hover:text-white transition duration-300">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-purple-200 hover:text-white transition duration-300">
+                        <i data-feather="instagram"></i>
+                    </a>
+                    <a href="#" class="text-purple-200 hover:text-white transition duration-300">
+                        <i data-feather="youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-purple-800 text-center text-purple-300 text-sm">
+                <p>© 2023 Purple Haze Experience. All rights reserved. | Created with <i data-feather="heart" class="inline w-4 h-4 text-pink-400"></i> for music lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    .container-imagem{
+            border: 2px solid #ddd; /* Uma borda simples */
+            padding: 10px;
+            display: inline-block; /* Para a borda envolver a imagem */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 10%; /* Garante que a imagem não ultrapasse a largura do contêiner */
+            height: 70px; /* Mantém a proporção da imagem */
+            display: block; /* Remove espaços extras abaixo da imagem */
+            border-radius: 4px; /* Bordas levemente arredondadas na imagem */
+        }
+
+    <script>
+        // Initialize Vanta.js background
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x8a2be2,
+            backgroundColor: 0x0,
+            size: 0.8
+        });
+
+        // Initialize feather icons
+        feather.replace();
+        
+        // Simple animation for cards on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-hover-effect');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
+ 
