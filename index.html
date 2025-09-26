@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyoncé: An Iconic Journey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+        .vanta-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .hover-grow {
+            transition: transform 0.3s ease;
+        }
+        .hover-grow:hover {
+            transform: scale(1.03);
+        }
+        .text-gold {
+            color: #D4AF37;
+        }
+        .bg-purple-dark {
+            background-color: #1A0A2E;
+        }
+    </style>
+</head>
+<body class="bg-purple-dark text-white font-montserrat">
+    <div id="vanta-bg" class="vanta-bg"></div>
+
+    <header class="relative z-10 py-16 px-4 md:px-8 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold font-playfair mb-4 text-gold">Beyoncé Giselle Knowles-Carter</h1>
+        <p class="text-xl md:text-2xl italic">The Undisputed Queen of Music & Culture</p>
+        <div class="mt-8">
+            <i data-feather="award" class="inline-block mx-2 text-gold"></i>
+            <i data-feather="music" class="inline-block mx-2 text-gold"></i>
+            <i data-feather="star" class="inline-block mx-2 text-gold"></i>
+        </div>
+       
+    </header>
+
+    <main class="relative z-10 max-w-6xl mx-auto px-4 md:px-8 pb-20">
+        <section class="glass-card rounded-xl p-6 md:p-8 mb-12 hover-grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 text-gold font-playfair">Global Icon</h2>
+            <p class="text-lg leading-relaxed">Born in Houston, Texas, <span class="font-bold text-gold">Beyoncé</span> began her journey to stardom in the late 90s as the lead singer of <span class="font-bold">Destiny's Child</span>, one of the best-selling girl groups of all time. Her solo career took off in the early 2000s, cementing her status as one of the most influential and acclaimed artists in music history.</p>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gold font-playfair">Career Milestones</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+                <div class="glass-card rounded-xl p-6 hover-grow">
+                    <div class="flex items-center mb-3">
+                        <i data-feather="users" class="mr-3 text-gold"></i>
+                        <h3 class="text-xl font-bold">Destiny's Child Era</h3>
+                    </div>
+                    <p class="text-gray-200">1997–2006: Dominated charts with hits like "Say My Name", "Survivor", and "Independent Women". The group laid the foundation for her future solo domination.</p>
+                </div>
+                <div class="glass-card rounded-xl p-6 hover-grow">
+                    <div class="flex items-center mb-3">
+                        <i data-feather="film" class="mr-3 text-gold"></i>
+                        <h3 class="text-xl font-bold">Visual Albums</h3>
+                    </div>
+                    <p class="text-gray-200">Revolutionized the music industry with the surprise release of <span class="font-bold">"BEYONCÉ"</span> (2013) and the visually stunning <span class="font-bold">"Lemonade"</span> (2016), blending music, film, and social commentary.</p>
+                </div>
+                <div class="glass-card rounded-xl p-6 hover-grow">
+                    <div class="flex items-center mb-3">
+                        <i data-feather="award" class="mr-3 text-gold"></i>
+                        <h3 class="text-xl font-bold">Grammy Queen</h3>
+                    </div>
+                    <p class="text-gray-200">The most awarded artist in <span class="font-bold">Grammy Awards</span> history with an impressive 32 wins, recognizing her work across multiple genres.</p>
+                </div>
+                <div class="glass-card rounded-xl p-6 hover-grow">
+                    <div class="flex items-center mb-3">
+                        <i data-feather="mic" class="mr-3 text-gold"></i>
+                        <h3 class="text-xl font-bold">Iconic Performances</h3>
+                    </div>
+                    <p class="text-gray-200">Her live shows, especially at the Super Bowl and Coachella (<span class="font-bold">"Beychella"</span>), are considered benchmarks of excellence and stage power.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card rounded-xl p-6 md:p-8 hover-grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gold font-playfair">Selected Solo Discography</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-start">
+                    <i data-feather="disc" class="mr-3 mt-1 text-gold"></i>
+                    <div>
+                        <h3 class="font-bold">Dangerously in Love (2003)</h3>
+                        <p class="text-gray-300">Solo debut featuring "Crazy in Love"</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="disc" class="mr-3 mt-1 text-gold"></i>
+                    <div>
+                        <h3 class="font-bold">I Am... Sasha Fierce (2008)</h3>
+                        <p class="text-gray-300">Introducing alter ego Sasha Fierce</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="disc" class="mr-3 mt-1 text-gold"></i>
+                    <div>
+                        <h3 class="font-bold">BEYONCÉ (2013)</h3>
+                        <p class="text-gray-300">The groundbreaking "visual album"</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="disc" class="mr-3 mt-1 text-gold"></i>
+                    <div>
+                        <h3 class="font-bold">Lemonade (2016)</h3>
+                        <p class="text-gray-300">Critically acclaimed masterpiece</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <i data-feather="disc" class="mr-3 mt-1 text-gold"></i>
+                    <div>
+                        <h3 class="font-bold">RENAISSANCE (2022)</h3>
+                        <p class="text-gray-300">Tribute to dance music & ballroom culture</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="relative z-10 py-8 text-center text-gray-400">
+        <p>&copy; 2023 Queen Bey's Reign - A Visual Tribute</p>
+        <div class="flex justify-center mt-4 space-x-4">
+            <a href="#" class="https://www.instagram.com/beyonce/"><i data-feather="instagram"></i></a>
+            <a href="#" class="https://x.com/beyonce"><i data-feather="twitter"></i></a>
+            <a href="#" class="https://www.youtube.com/user/beyonce"><i data-feather="youtube"></i></a>
+        </div>
+    </footer>
+
+
+    <script>
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xd4af37,
+            backgroundColor: 0x1a0a2e,
+            size: 1.10
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
